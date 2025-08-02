@@ -22,8 +22,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [solution URL](https://your-solution-url.com)
-- Live Site URL: [live site](https://your-live-site-url.com)
+- Solution URL: [solution URL](https://github.com/Vilodya/qr-code-component-main)
+- Live Site URL: [live site](https://vilodya.github.io/qr-code-component-main/)
 
 ## My process
 
